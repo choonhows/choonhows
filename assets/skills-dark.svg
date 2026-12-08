@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="136" viewBox="0 0 420 136">
+<style>
+  .f { opacity: 0; animation: up .6s cubic-bezier(.2,.8,.2,1) forwards; }
+  @keyframes up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
+  @keyframes pulse { 0% { opacity: .6; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
+  @media (prefers-reduced-motion: reduce) { .f, .pulse { animation: none; opacity: 1; } .pulse { opacity: 0; } }
+</style>
+<g class="f" style="animation-delay:0.26s">
+<rect x=".5" y=".5" width="419" height="135" rx="14" fill="#0a0a0a" stroke="#27272a"/>
+<text x="24" y="38" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" letter-spacing="-.2" fill="#fafafa">agent-skills-updater</text>
+<path d="M382 28 L392 18 M384 18 H392 V26" stroke="#52525b" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="66" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a1a1aa">Keeps vendored Claude Code / Codex</text><text x="24" y="86" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a1a1aa">skills synced with upstream.</text>
+<circle cx="29" cy="114" r="5" fill="#3572A5"/>
+<text x="41" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa">Python</text>
+<rect x="360" y="103" width="36" height="20" rx="10" fill="#18181b" stroke="#27272a"/>
+<text x="378" y="117" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa">CLI</text>
+</g></svg>
